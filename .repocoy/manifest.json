@@ -1,0 +1,119 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "ECO-LENSE-INTELLIGENCE",
+  "sourceRepoId": "1333186153",
+  "sourceRepoFullName": "Odum20/ECO-LENSE-INTELLIGENCE",
+  "boundaryCounts": {
+    "sourceFilesProtected": 63,
+    "includedFilesCount": 12,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 63,
+  "publicRepoName": "eco-lense-intelligence-repocoy",
+  "publicRepoFullName": "Odum20/eco-lense-intelligence-repocoy",
+  "publishedAt": "2026-12-05",
+  "headline": "ECO LENSE INTELLIGENCE",
+  "description": "A regional ecological monitoring and diagnostics platform designed for researchers and environmentalists, featuring high-contrast interfaces that map key stress factors and vulnerability indexes across critical environmental areas.",
+  "summary": "A regional ecological monitoring and diagnostics platform designed for researchers and environmentalists, featuring high-contrast interfaces that map key stress factors and vulnerability indexes across critical environmental areas.",
+  "license": "All-Rights-Reserved",
+  "primaryLanguage": "TypeScript",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "public/apple-touch-icon.png",
+    "public/assets/aistudio/image_183b6c68.png",
+    "public/robots.txt",
+    "Youtube-links/Watch about Ecolense.txt",
+    "screenshots/Screenshot 2026-12-05 122546.png",
+    "screenshots/Screenshot 2026-12-05 122637.webp",
+    "screenshots/Screenshot 2026-12-05 122821.png",
+    "screenshots/Screenshot 2026-12-05 122955.png",
+    ".repocoy/showcase-preview.png",
+    ".repocoy/manifest.json"
+  ],
+  "coverImageUrl": "https://raw.githubusercontent.com/Odum20/eco-lense-intelligence-repocoy/HEAD/.repocoy/showcase-preview.png",
+  "previewImageSource": "app-logo",
+  "previewAssetPath": "public/icon-512.png",
+  "selectedAssetIds": [
+    "custom_1796474160083_4l85w",
+    "custom_1796473829002_xe2td",
+    "custom_1796473832562_f3a2d",
+    "custom_1796473832591_s1uv1",
+    "custom_1796473832613_o8476",
+    "asset_1333186153_0_README_md",
+    "asset_1333186153_1_apple_touch_icon_png",
+    "asset_1333186153_2_image_183b6c68_png",
+    "asset_1333186153_14_robots_txt"
+  ],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [
+    "screenshots",
+    "Youtube-links"
+  ],
+  "customAssets": [
+    {
+      "id": "custom_1796474160083_4l85w",
+      "name": "Watch about Ecolense.txt",
+      "folder": "Youtube-links",
+      "content": "First Video(youtube): https://youtu.be/XkaoyncV3BU\r\nFollow up Second video: https://youtu.be/-vTi74DcbD4",
+      "mimeType": "text/plain",
+      "isBase64": false,
+      "sizeBytes": 104,
+      "category": "documentation",
+      "previewType": "text",
+      "uploadedAt": "2026-12-05T12:36:00.083Z"
+    },
+    {
+      "id": "custom_1796473829002_xe2td",
+      "name": "Screenshot 2026-12-05 122546.png",
+      "folder": "screenshots",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 1079657,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-05T12:30:29.002Z"
+    },
+    {
+      "id": "custom_1796473832562_f3a2d",
+      "name": "Screenshot 2026-12-05 122637.webp",
+      "folder": "screenshots",
+      "content": "",
+      "mimeType": "image/webp",
+      "isBase64": true,
+      "sizeBytes": 270154,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-05T12:30:32.562Z"
+    },
+    {
+      "id": "custom_1796473832591_s1uv1",
+      "name": "Screenshot 2026-12-05 122821.png",
+      "folder": "screenshots",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 779665,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-05T12:30:32.591Z"
+    },
+    {
+      "id": "custom_1796473832613_o8476",
+      "name": "Screenshot 2026-12-05 122955.png",
+      "folder": "screenshots",
+      "content": "",
+      "mimeType": "image/png",
+      "isBase64": true,
+      "sizeBytes": 296833,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-05T12:30:32.613Z"
+    }
+  ],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
