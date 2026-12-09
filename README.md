@@ -1,41 +1,66 @@
-# ECO LENSE INTELLIGENCE
+<div align="center">
 
-## Project Overview
+# 🌍 ECO LENSE (EcoWatch Intelligence)
+### AI-Powered Real-Time Environmental Intelligence & Satellite Monitoring Platform
 
-A regional ecological monitoring and diagnostics platform designed for researchers and environmentalists, featuring high-contrast interfaces that map key stress factors and vulnerability indexes across critical environmental areas.
+[![Status](https://img.shields.io/badge/STATUS-ACTIVE%20PROTOTYPE-emerald?style=for-the-badge&logo=satellite)](https://github.com/)
+[![Engine](https://img.shields.io/badge/ENGINE-GEMINI%20AI%20%2B%20EARTH%20ENGINE-cyan?style=for-the-badge&logo=google)](https://github.com/)
+[![Stack](https://img.shields.io/badge/STACK-REACT%20%2B%20EXPRESS%20%2B%20TS-blue?style=for-the-badge&logo=typescript)](https://github.com/)
 
-## Problem Solved
+*Translating complex climate telemetry, satellite imagery, and ecological risk data into actionable intelligence for schools and communities.*
 
-Teams working with TypeScript systems need predictable architecture, verified documentation, and visual clarity without exposing proprietary internal implementation details.
+</div>
 
-## Key Features
+---
 
-- Modular architecture built around TypeScript
-- Includes 4 curated architecture & technical documentation files
-- Structured public showcase layout generated with source isolation
+## 🚀 Overview
 
-## Technology Stack
+**Eco Lense** is an advanced, real-time environmental intelligence platform built to monitor ecological anomalies from a satellite perspective. Initially calibrated for regional and ecological concerns within Ghana—specifically targeting critical crises like illegal mining (**Galamsey**) water pollution, air quality degradation, and forest reserve canopy loss—Eco Lense integrates cutting-edge multispectral satellite remote sensing with Google's Gemini AI.
 
-- **TypeScript**
+Recognized by **Theophilus Berchi (Youth Commonwealth Ambassador for Ghana)** and currently piloted in several Senior High Schools (SHS), the platform empowers students, researchers, and environmentalists with real-time geospatial monitoring tools.
 
-## Included Materials
+---
 
-- [Paste_October_21__2026_-_6_43AM_f6b6fa8b.txt](./public/assets/aistudio/Paste_October_21__2026_-_6_43AM_f6b6fa8b.txt)
-- [robots.txt](./public/robots.txt)
-- [requirements.txt](./python_pipeline/requirements.txt)
+## 🌟 Key Features
 
-## Credits & Acknowledgements
+*   **🛰️ Multispectral Satellite Intelligence:** 
+    *   **True-Color (VIS):** RGB baseline surface imagery.
+    *   **Thermographic (LWIR/LST):** Radiometric heat flux and surface temperature anomaly mapping.
+    *   **Panchromatic / SWIR (B&W):** Near-infrared albedo and moisture stress mapping.
+*   **💧 Galamsey & Water Basin Tracking:** Real-time turbidity, suspended sediment, and heavy metal runoff monitoring across major river basins (Pra, Ankobra, Birim, Offin).
+*   **💨 Air Quality & PM2.5 Telemetry:** Live tracking of particulate matter, nitrogen dioxide ($\text{NO}_2$), and carbon monoxide anomalies.
+*   **🌳 Deforestation & Canopy Loss Detection:** NDVI-based vegetation health and forest reserve degradation alerts.
+*   **🤖 Gemini AI Crisis Diagnosis:** Intelligent automated report generation, live crisis audio/data stream analysis, and instant DOCX/PDF export.
+*   **🌐 Interactive 3D Geospatial Cockpit:** Powered by Three.js particle globe, Leaflet/MapLibre map overlays, and dynamic heatmaps.
+*   **🗣️ Multilingual Support:** Fully accessible in **English**, **Asante Twi**, **French**, and **Hausa**.
 
-Maintained by Odum20 (Odum20). Published via Repocoy Showcase Builder.
+---
 
-## Relevant Links
+## 🛠️ Technology Stack
 
-- Source Owner: https://github.com/Odum20
-- Architecture & Docs: ./docs
+*   **Frontend:** React 19, TypeScript, Tailwind CSS, Vite, Leaflet, MapLibre GL, Three.js, Recharts, Lucide Icons.
+*   **Backend & Serverless:** Node.js, Express, TypeScript, esbuild (optimized for both local Node servers, Google Cloud Run, and Vercel Serverless Functions).
+*   **Geospatial & AI APIs:** `@google/earthengine`, `@google/genai` (Gemini API), OpenWeather API, Turf.js.
+
+---
+
+## 📂 Project Structure
+
+```tree
+├── api/                  # Vercel serverless function entrypoints
+├── public/               # Static assets, about.html, terms.html, privacy.html
+├── src/                  
+│   ├── App.tsx           # Main geospatial dashboard & command cockpit
+│   ├── LandingPage.tsx   # 3D interactive particle globe landing interface
+│   ├── TexturedGlobe.tsx # WebGL / Canvas textured globe renderer
+│   └── services/         # Satellite cron & API integration services
+├── server.ts             # Express REST API & Google Earth Engine proxy
+├── package.json          # Dependencies & build scripts
+└── vercel.json           # Vercel serverless configuration
 
 ## License
 
 Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
-_Curated via Repocoy Showcase Builder from private repository `Odum20/ECO-LENSE-INTELLIGENCE`. Proprietary source code remains private and excluded._
+_Curated via Repocoy Builder from private repository `Odum20/ECO-LENSE-INTELLIGENCE`. Proprietary source code remains private and excluded._
