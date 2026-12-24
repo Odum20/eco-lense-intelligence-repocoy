@@ -1,9 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "generator": "repocoy",
-  "originRepoName": "ECO-LENSE-INTELLIGENCE",
-  "sourceRepoId": "1333186153",
-  "sourceRepoFullName": "Odum20/ECO-LENSE-INTELLIGENCE",
+  "sourceRepoHash": "f7b9377e10f49456ba3c1b5fb7cb12803de564228331224dfb220d6eb7e13c75",
   "boundaryCounts": {
     "sourceFilesProtected": 63,
     "includedFilesCount": 12,
@@ -12,7 +10,7 @@
   "excludedSourceFilesCount": 63,
   "publicRepoName": "eco-lense-intelligence-repocoy",
   "publicRepoFullName": "Odum20/eco-lense-intelligence-repocoy",
-  "publishedAt": "2026-12-09",
+  "publishedAt": "2026-12-24",
   "headline": "ECO LENSE INTELLIGENCE",
   "description": "A regional ecological monitoring and diagnostics platform designed for researchers and environmentalists, featuring high-contrast interfaces that map key stress factors and vulnerability indexes across critical environmental areas.",
   "summary": "A regional ecological monitoring and diagnostics platform designed for researchers and environmentalists, featuring high-contrast interfaces that map key stress factors and vulnerability indexes across critical environmental areas.",
@@ -21,12 +19,12 @@
   "includedFiles": [
     "README.md",
     "LICENSE",
+    "ARCHITECTURE.md",
     "public/apple-touch-icon.png",
-    "public/assets/aistudio/image_183b6c68.png",
     "public/robots.txt",
+    "screenshots/Screenshot 2026-12-05 122637.webp",
     "Youtube-links/Watch about Ecolense.txt",
     "screenshots/Screenshot 2026-12-05 122546.png",
-    "screenshots/Screenshot 2026-12-05 122637.webp",
     "screenshots/Screenshot 2026-12-05 122821.png",
     "screenshots/Screenshot 2026-12-05 122955.png",
     ".repocoy/showcase-preview.png",
@@ -36,14 +34,15 @@
   "previewImageSource": "app-logo",
   "previewAssetPath": "public/icon-512.png",
   "selectedAssetIds": [
+    "custom_1798151915321_pz1a7",
     "custom_1796474160083_4l85w",
     "custom_1796473829002_xe2td",
     "custom_1796473832562_f3a2d",
     "custom_1796473832591_s1uv1",
     "custom_1796473832613_o8476",
-    "asset_1333186153_1_apple_touch_icon_png",
-    "asset_1333186153_2_image_183b6c68_png",
-    "asset_1333186153_14_robots_txt"
+    "asset_1333186153_2_apple_touch_icon_png",
+    "asset_1333186153_15_robots_txt",
+    "asset_1333186153_1_ARCHITECTURE_md"
   ],
   "assetOverrides": {},
   "assetReplacements": {},
@@ -52,6 +51,19 @@
     "Youtube-links"
   ],
   "customAssets": [
+    {
+      "id": "custom_1798151915321_pz1a7",
+      "name": "Screenshot 2026-12-05 122637.webp",
+      "folder": "screenshots",
+      "content": "",
+      "mimeType": "image/webp",
+      "isBase64": true,
+      "sizeBytes": 270154,
+      "category": "screenshot",
+      "previewType": "image",
+      "uploadedAt": "2026-12-24T22:38:35.321Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/eco-lense-intelligence-repocoy/HEAD/screenshots/Screenshot%202026-12-05%20122637.webp"
+    },
     {
       "id": "custom_1796474160083_4l85w",
       "name": "Watch about Ecolense.txt",
@@ -62,7 +74,8 @@
       "sizeBytes": 104,
       "category": "documentation",
       "previewType": "text",
-      "uploadedAt": "2026-12-05T12:36:00.083Z"
+      "uploadedAt": "2026-12-05T12:36:00.083Z",
+      "remoteUrl": "https://raw.githubusercontent.com/Odum20/eco-lense-intelligence-repocoy/HEAD/Youtube-links/Watch%20about%20Ecolense.txt"
     },
     {
       "id": "custom_1796473829002_xe2td",
@@ -118,5 +131,42 @@
     }
   ],
   "quarantineOverrideUnlocked": false,
-  "overriddenAssetIds": []
+  "overriddenAssetIds": [],
+  "proofOfWorkDisplay": {
+    "showBrand": true,
+    "showCommitStats": true,
+    "showStack": true
+  },
+  "proofOfWork": {
+    "enabled": true,
+    "algorithm": "HMAC-SHA256",
+    "fingerprint": "51505ed20bc9",
+    "signature": "51505ed20bc9f59526527380c5b71c9da267c5bd7320aaaf62168b6b40bcedb4",
+    "display": {
+      "showBrand": true,
+      "showCommitStats": true,
+      "showStack": true
+    },
+    "stats": {
+      "version": "1.1",
+      "sourceRepoHash": "f7b9377e10f49456ba3c1b5fb7cb12803de564228331224dfb220d6eb7e13c75",
+      "publicRepoFullName": "Odum20/eco-lense-intelligence-repocoy",
+      "primaryLanguage": "React",
+      "languages": [
+        "React",
+        "Three.js",
+        "Gemini API",
+        "TypeScript",
+        "Express",
+        "Tailwind CSS",
+        "Python",
+        "NumPy"
+      ],
+      "commitCount": 30,
+      "lockedSourceFilesCount": 63,
+      "includedFilesCount": 10,
+      "includedFilesSha256": "b8a47148215040f729ae6aac195be5657600d6f79fc56cf23a7e8964bec34433",
+      "issuedAt": "2026-12-24T22:45:46.913Z"
+    }
+  }
 }

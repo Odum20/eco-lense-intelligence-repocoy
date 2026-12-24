@@ -1,6 +1,9 @@
 <div align="center">
 
 # 🌍 ECO LENSE (EcoWatch Intelligence)
+
+[![Published with Repocoy](./.repocoy/verified-badge.svg)](https://repocoy.com)
+
 ### AI-Powered Real-Time Environmental Intelligence & Satellite Monitoring Platform
 
 [![Status](https://img.shields.io/badge/STATUS-ACTIVE%20PROTOTYPE-emerald?style=for-the-badge&logo=satellite)](https://github.com/)
@@ -17,7 +20,7 @@
 
 **Eco Lense** is an advanced, real-time environmental intelligence platform built to monitor ecological anomalies from a satellite perspective. Initially calibrated for regional and ecological concerns within Ghana—specifically targeting critical crises like illegal mining (**Galamsey**) water pollution, air quality degradation, and forest reserve canopy loss—Eco Lense integrates cutting-edge multispectral satellite remote sensing with Google's Gemini AI.
 
-Recognized by **Theophilus Berchi (Youth Commonwealth Ambassador for Ghana)** and currently piloted in several Senior High Schools (SHS), the platform empowers students, researchers, and environmentalists with real-time geospatial monitoring tools.
+Developed by ** Kwesi Odum (KNUST STUDENT OF ENVIRONMENTAL SCIENCE DEPARTMENT)** EcoLense is built to empower students, researchers, and environmentalists with real-time geospatial monitoring tools. This public repository serves as the showcase for the core documentation, architecture notes, and verified build record of The Original EcoLense Intelligence, while the underlying source code remains private.
 
 ---
 
@@ -63,4 +66,4 @@ Recognized by **Theophilus Berchi (Youth Commonwealth Ambassador for Ghana)** an
 Repocoy documentation and visual artifacts are provided under **All Rights Reserved**.
 
 ---
-_Curated via Repocoy Builder from private repository `Odum20/ECO-LENSE-INTELLIGENCE`. Proprietary source code remains private and excluded._
+_Curated via Repocoy Builder from a private repository. Proprietary source code remains private and excluded._
