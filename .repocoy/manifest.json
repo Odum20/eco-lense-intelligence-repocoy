@@ -3,9 +3,8 @@
   "generator": "repocoy",
   "sourceRepoHash": "f7b9377e10f49456ba3c1b5fb7cb12803de564228331224dfb220d6eb7e13c75",
   "boundaryCounts": {
-    "sourceFilesProtected": 63,
-    "includedFilesCount": 12,
-    "failedFilesCount": 0
+    "includedFilesCount": 11,
+    "sourceFilesProtected": 63
   },
   "excludedSourceFilesCount": 63,
   "publicRepoName": "eco-lense-intelligence-repocoy",
@@ -17,17 +16,16 @@
   "license": "All-Rights-Reserved",
   "primaryLanguage": "TypeScript",
   "includedFiles": [
-    "README.md",
-    "LICENSE",
     "ARCHITECTURE.md",
+    "LICENSE",
+    "README.md",
+    "Youtube-links/Watch about Ecolense.txt",
     "public/apple-touch-icon.png",
     "public/robots.txt",
-    "screenshots/Screenshot 2026-12-05 122637.webp",
-    "Youtube-links/Watch about Ecolense.txt",
     "screenshots/Screenshot 2026-12-05 122546.png",
+    "screenshots/Screenshot 2026-12-05 122637.webp",
     "screenshots/Screenshot 2026-12-05 122821.png",
     "screenshots/Screenshot 2026-12-05 122955.png",
-    ".repocoy/showcase-preview.png",
     ".repocoy/manifest.json"
   ],
   "coverImageUrl": "https://raw.githubusercontent.com/Odum20/eco-lense-intelligence-repocoy/HEAD/.repocoy/showcase-preview.png",
@@ -140,8 +138,8 @@
   "proofOfWork": {
     "enabled": true,
     "algorithm": "HMAC-SHA256",
-    "fingerprint": "51505ed20bc9",
-    "signature": "51505ed20bc9f59526527380c5b71c9da267c5bd7320aaaf62168b6b40bcedb4",
+    "fingerprint": "c2509b47123f",
+    "signature": "c2509b47123f7a935bba48067faffff568726091ae565e4a3ac8f6f9263c5336",
     "display": {
       "showBrand": true,
       "showCommitStats": true,
@@ -166,7 +164,10 @@
       "lockedSourceFilesCount": 63,
       "includedFilesCount": 10,
       "includedFilesSha256": "b8a47148215040f729ae6aac195be5657600d6f79fc56cf23a7e8964bec34433",
-      "issuedAt": "2026-12-24T22:45:46.913Z"
+      "originCreatedAt": "2026-08-13T14:07:09Z",
+      "issuedAt": "2026-12-24T23:14:18.998Z"
     }
-  }
+  },
+  "schemaVersion": "1.1",
+  "lastSyncedAt": "Just now"
 }
